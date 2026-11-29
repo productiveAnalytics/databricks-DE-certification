@@ -4,12 +4,20 @@ Refer: https://www.databricks.com/learn/certification/data-engineer-associate
 
 ## Module 1: Data Ingestion with Lakeflow Connect
 https://employee-academy.databricks.com/learn/courses/3622/data-ingestion-with-lakeflow-connect/
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2968/data-ingestion-with-lakeflow-connect
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2963/data-ingestion-with-lakeflow-connect
 
 ## Module 2: Deploy Workloads with Lakeflow Jobs
 https://employee-academy.databricks.com/learn/courses/3625/deploy-workloads-with-lakeflow-jobs/
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2978/deploy-workloads-with-lakeflow-jobs
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/1365/deploy-workloads-with-lakeflow-jobs
 
 ## Module 3: Build Data Pipelines with Apache Spark Declarative Pipelines
 https://employee-academy.databricks.com/learn/courses/3624/build-data-pipelines-with-apache-spark-declarative-pipelines/
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2965/build-data-pipelines-with-apache-spark-declarative-pipelines
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2971/build-data-pipelines-with-apache-spark-declarative-pipelines
 
 ## Module 4: DevOps Essentials for Data Engineering
 https://employee-academy.databricks.com/learn/courses/3641/devops-essentials-for-data-engineering/
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3638/devops-essentials-for-data-engineering
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3640/devops-essentials-for-data-engineering
