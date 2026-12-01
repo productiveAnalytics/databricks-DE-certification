@@ -55,3 +55,9 @@ Refer branch: [databricks-performance-optimization](https://github.com/productiv
 
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2966/databricks-performance-optimization
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2967/databricks-performance-optimization
+
+## Module 8: Automated Deployment with Declarative Automation Bundles
+Refer branch: [automated-deployment-with-declarative-automation-bundles](https://github.com/productiveAnalytics/databricks-DE-certification/tree/automated-deployment-with-declarative-automation-bundles)
+
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3488/automated-deployment-with-declarative-automation-bundles
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3489/automated-deployment-with-declarative-automation-bundles
