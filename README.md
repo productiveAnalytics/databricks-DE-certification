@@ -10,6 +10,8 @@ https://employee-academy.databricks.com/learn/courses/3622/data-ingestion-with-l
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2963/data-ingestion-with-lakeflow-connect 
 
 ## Module 2: Deploy Workloads with Lakeflow Jobs
+Refer branch: [deploy-workloads-with-lakeflow-jobs](https://github.com/productiveAnalytics/databricks-DE-certification/tree/deploy-workloads-with-lakeflow-jobs)
+
 https://employee-academy.databricks.com/learn/courses/3625/deploy-workloads-with-lakeflow-jobs/
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2979/deploy-workloads-with-lakeflow-jobs
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/1365/deploy-workloads-with-lakeflow-jobs
