@@ -50,7 +50,7 @@ Refer branch: [databricks-data-privacy](https://github.com/productiveAnalytics/d
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3762/databricks-data-privacy
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3767/databricks-data-privacy
 
-## Module 7:
+## Module 7: Databricks Performance Optimization
 Refer branch: [databricks-performance-optimization](https://github.com/productiveAnalytics/databricks-DE-certification/tree/databricks-performance-optimization)
 
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2966/databricks-performance-optimization
