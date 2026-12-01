@@ -24,6 +24,8 @@ https://employee-academy.databricks.com/learn/courses/3624/build-data-pipelines-
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2971/build-data-pipelines-with-apache-spark-declarative-pipelines
 
 ## Module 4: DevOps Essentials for Data Engineering
+Refer branch: [devops-essentials-for-data-engineering](https://github.com/productiveAnalytics/databricks-DE-certification/tree/devops-essentials-for-data-engineering)
+
 https://employee-academy.databricks.com/learn/courses/3641/devops-essentials-for-data-engineering/
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3639/devops-essentials-for-data-engineering
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3640/devops-essentials-for-data-engineering
