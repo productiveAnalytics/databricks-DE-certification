@@ -32,6 +32,7 @@ https://employee-academy.databricks.com/learn/courses/3641/devops-essentials-for
 
 
 ---
+---
 
 
 # Databricks Data Engineer (professional)
@@ -43,3 +44,8 @@ Refer branch: [advanced-techniques-with-apache-spark-declarative-pipelines](http
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2974/advanced-techniques-with-apache-spark-declarative-pipelines
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2972/advanced-techniques-with-apache-spark-declarative-pipelines
 
+## Module 6: Databricks Data Privacy
+Refer branch: [databricks-data-privacy](https://github.com/productiveAnalytics/databricks-DE-certification/tree/databricks-data-privacy)
+
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3762/databricks-data-privacy
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3767/databricks-data-privacy
