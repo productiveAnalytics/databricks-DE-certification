@@ -17,6 +17,8 @@ https://employee-academy.databricks.com/learn/courses/3625/deploy-workloads-with
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/1365/deploy-workloads-with-lakeflow-jobs
 
 ## Module 3: Build Data Pipelines with Apache Spark Declarative Pipelines
+Refer branch: [build-data-pipelines-with-apache-spark-declarative-pipelines](https://github.com/productiveAnalytics/databricks-DE-certification/tree/build-data-pipelines-with-apache-spark-declarative-pipelines)
+
 https://employee-academy.databricks.com/learn/courses/3624/build-data-pipelines-with-apache-spark-declarative-pipelines/
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2970/build-data-pipelines-with-apache-spark-declarative-pipelines
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2971/build-data-pipelines-with-apache-spark-declarative-pipelines
