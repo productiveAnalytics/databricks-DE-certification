@@ -1,4 +1,4 @@
-# Databricks Data Engineer associate
+# Databricks Data Engineer (associate)
 Databricks Data Engineering certification prep using databrick employee-academy
 Refer: https://www.databricks.com/learn/certification/data-engineer-associate
 
@@ -29,3 +29,17 @@ Refer branch: [devops-essentials-for-data-engineering](https://github.com/produc
 https://employee-academy.databricks.com/learn/courses/3641/devops-essentials-for-data-engineering/
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3639/devops-essentials-for-data-engineering
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3640/devops-essentials-for-data-engineering
+
+
+---
+
+
+# Databricks Data Engineer (professional)
+Databricks Data Engineering certification (Advanced) prep using databrick partner-academy
+
+## Module 5: Advanced Techniques with Apache Spark Declarative Pipelines
+Refer branch: [advanced-techniques-with-apache-spark-declarative-pipelines](https://github.com/productiveAnalytics/databricks-DE-certification/tree/advanced-techniques-with-apache-spark-declarative-pipelines)
+
+- partner-academy (lab): https://partner-academy.databricks.com/learn/courses/2974/advanced-techniques-with-apache-spark-declarative-pipelines
+- partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/2972/advanced-techniques-with-apache-spark-declarative-pipelines
+
