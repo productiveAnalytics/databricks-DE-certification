@@ -61,3 +61,14 @@ Refer branch: [automated-deployment-with-declarative-automation-bundles](https:/
 
 - partner-academy (lab): https://partner-academy.databricks.com/learn/courses/3488/automated-deployment-with-declarative-automation-bundles
 - partner-academy (elearning): https://partner-academy.databricks.com/learn/courses/3489/automated-deployment-with-declarative-automation-bundles
+
+
+---
+---
+
+# Extra for Data Engineer
+
+## Lakebase for the Data Engineer
+Refer branch: [lakebase-for-the-data-engineer](https://github.com/productiveAnalytics/databricks-DE-certification/tree/lakebase-for-the-data-engineer)
+
+- https://partner-academy.databricks.com/learn/courses/6387/lakebase-for-the-data-engineer
